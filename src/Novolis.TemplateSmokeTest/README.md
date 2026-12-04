@@ -14,7 +14,7 @@ Minimal packable library used to validate NuGet publishing and CI smoke workflow
 dotnet add package Novolis.TemplateSmokeTest
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 
