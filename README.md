@@ -66,7 +66,7 @@ Bootstrap / active development — intentionally small surface for merge and rel
 dotnet add package Novolis.TemplateSmokeTest
 ```
 
-Packages publish to **GitHub Packages** (`2026.1.*`) and **nuget.org**. Use **`Novolis.Platform.slnx`** for local ProjectReference iteration on dependent repos.
+Packages publish to **GitHub Packages** (`2027.0.*`) and **nuget.org**. Use **`Novolis.Platform.slnx`** for local ProjectReference iteration on dependent repos.
 
 ## Quick start
 
